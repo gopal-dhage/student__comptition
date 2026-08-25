@@ -31,7 +31,7 @@
 29. Write a query to display results where category is Girls.
 30. Write a query to display results where rank obtained is 1.
 31. Write a query to display results ordered by score in ascending order.
-32. 32. Write a query to display results ordered by score in descending order.
+32. Write a query to display results ordered by score in descending order.
 33. Write a query to display top 3 highest scores.
 34. Write a query to display first 5 records from Students.
 35. Write a query to count number of participants in each sport.
